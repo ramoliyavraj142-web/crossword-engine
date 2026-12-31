@@ -1,0 +1,130 @@
+{
+  "puzzle_id": "final",
+  "news_date": "2026-12-31",
+  "grid": [
+    "######B#A",
+    "####D#R#B",
+    "#SHARMA#D",
+    "####A#ZHU",
+    "##L#M#I#L",
+    "#MOHANLAL",
+    "##H#####A",
+    "SPIN####H",
+    "##T######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "BRAZIL",
+      "clue": "Five-time World Cup champions knocked out by Norway.",
+      "topic": "sports",
+      "source": {
+        "title": "Sanju Samson, Kumkum Mohod, Antonelli, Haaland: Indian Express writers reflect on 2026",
+        "url": "https://indianexpress.com/article/sports/sanju-samson-kumkum-antonelli-haaland-world-cup-best-moments-2026-11027750/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ABDULLAH",
+      "clue": "Chief Minister monitoring the rescue operations after a Gurez avalanche.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Massive avalanche strikes Gurez area of Bandipora district in Jammu and Kashmir",
+        "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "DRAMA",
+      "clue": "Genre featuring romantic leads like Kim Seon-ho in a Netflix series.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kim Seon-ho interview: On ‘Can This Love Be Translated?’ and all things romance",
+        "url": "https://www.thehindu.com/entertainment/movies/kim-seon-ho-interview-can-this-love-be-translated-go-youn-jung-yoo-young-eun-netflix-kdrama/article70564852.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "SHARMA",
+      "clue": "Former Supreme Court judge appointed as chairperson of the Delimitation Commission.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delimitation Commission: Rahul Gandhi says ‘Modi, Shah already have report ready’; questions Justice Sharma’s appointment",
+        "url": "https://www.thehindu.com/news/national/delimitation-commission-rahul-gandhi-slams-modi-shah-gyanesh-justice-sharma/article71875767.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 7,
+      "answer": "ZHU",
+      "clue": "Winner whose incorrect draw claim sparked controversy in the World Blitz final.",
+      "topic": "sports",
+      "source": {
+        "title": "Arbiters for World Blitz under fire after allowing incorrect draw claim against Bodhana",
+        "url": "https://indianexpress.com/article/sports/chess/world-blitz-arbiters-under-fire-bodhana-sivanandan-zhu-jiner-11027780/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "LOHIT",
+      "clue": "Arunachal Pradesh district forest division warning residents about a roaming tiger.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Beware of roaming tiger, Arunachal town warned",
+        "url": "https://www.thehindu.com/news/national/arunachal-pradesh/beware-of-roaming-tiger-arunachal-town-warned/article71865064.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "MOHANLAL",
+      "clue": "Actor who starred alongside Mammootty in the eagerly awaited film Patriot.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Top 5 Malayalam films of 2026: ‘Bethlehem Kudumba Unit,’ ‘Balan The Boy’, and more",
+        "url": "https://www.thehindu.com/entertainment/movies/top-5-best-malayalam-movies-of-2026-bethlehem-kudumba-unit-balan-the-boy/article71867981.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "SPIN",
+      "clue": "Bowling skill associated with Nathan Lyon's career speculations.",
+      "topic": "sports",
+      "source": {
+        "title": "Australia head coach McDonald stresses he needs Smith, Lyon on India tour",
+        "url": "https://indianexpress.com/article/sports/cricket/steve-smith-nathan-lyon-india-vs-australia-bgt-2027-plans-11027845/",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": []
+}

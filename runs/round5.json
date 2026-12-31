@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-30",
+  "grid": [
+    "##B######",
+    "VEENA###R",
+    "##N###S#I",
+    "T#G#N#A#S",
+    "ADANI#M#H",
+    "T#L#F#S#A",
+    "A#U#T#O#B",
+    "#PRIYANSH",
+    "##U######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "BENGALURU",
+      "clue": "City where Art Beru builds a larger artistic community.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Infinite emotions find expression on canvas",
+        "url": "https://www.thehindu.com/entertainment/art/infinite-emotions-find-expression-on-canvas/article71868941.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "VEENA",
+      "clue": "Musical instrument described as closest to the human voice.",
+      "topic": "entertainment",
+      "source": {
+        "title": "What gives the veena its distinctive tone?",
+        "url": "https://www.thehindu.com/entertainment/music/veena-making-craftsmanship-science-behind-its-sound/article71864170.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "RISHABH",
+      "clue": "Delhi player who scored 69 against Chhattisgarh.",
+      "topic": "sports",
+      "source": {
+        "title": "Inability to convert key moments cost Delhi dear in the Vijay Hazare Trophy",
+        "url": "https://www.thehindu.com/sport/cricket/inability-to-convert-key-moments-cost-delhi-dear-in-the-vijay-hazare-trophy/article71872797.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "SAMSON",
+      "clue": "Player whose pyrotechnics inspired India's T20 World Cup defense.",
+      "topic": "sports",
+      "source": {
+        "title": "It has been a rollercoaster ride for India in sport in 2026",
+        "url": "https://www.thehindu.com/sport/it-has-been-a-rollercoaster-ride-for-india-in-sport-in-2026/article71872548.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "TATA",
+      "clue": "Surname shared by perpetual members Noel and Jimmy in a trust dispute.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Trusts dispute: Charity Commissioner asks SRTT to expand board to six, drop two perpetual members",
+        "url": "https://www.thehindu.com/business/Industry/tata-trusts-dispute-charity-commissioner-asks-srtt-to-expand-board-to-six-drop-two-perpetual-members/article71871403.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "NIFTY",
+      "clue": "Stock market index that fell 196.20 points on Wednesday.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Markets reverse early gains, fall 0.8% ahead of U.S. Fed minutes",
+        "url": "https://www.thehindu.com/business/markets-fall-for-second-day-amid-bank-stock-sell-off-us-fed-rate-hike-fears-sensex-down-635-points/article71872502.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ADANI",
+      "clue": "Group that rejected Congress allegations regarding Adivasi land gifts.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Adani rejects Congress claim of 1.5 lakh acres of Adivasi land gift, says 42,455 acres in list linked to projects it has no role in",
+        "url": "https://www.thehindu.com/business/Industry/adani-rejects-congress-claim-of-15-lakh-acres-of-adivasi-land-gift-says-42455-acres-in-list-linked-to-projects-it-has-no-role-in/article71874049.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "PRIYANSH",
+      "clue": "Batter who scored 181 off 68 balls against Tamil Nadu.",
+      "topic": "sports",
+      "source": {
+        "title": "Vijay Hazare Trophy: We have to adapt to the changing demands of the game, says Priyansh Arya",
+        "url": "https://www.thehindu.com/sport/cricket/priyansh-arya-interview-vijay-hazare-trophy-2026-adapting-to-changing-demands-of-cricket/article71872905.ece",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "RISHABH"
+        },
+        {
+          "word": "4D",
+          "guess": "SAMSON"
+        },
+        {
+          "word": "7A",
+          "guess": "ADANI"
+        },
+        {
+          "word": "8A",
+          "guess": "PRIYANSH"
+        },
+        {
+          "word": "2A",
+          "guess": "VEENA"
+        },
+        {
+          "word": "5D",
+          "guess": "TATA"
+        },
+        {
+          "word": "6D",
+          "guess": "NIFTY"
+        },
+        {
+          "word": "1D",
+          "guess": "HYDERABAD"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "VEENA"
+        },
+        {
+          "word": "1D",
+          "guess": "BENGALURU"
+        },
+        {
+          "word": "7A",
+          "guess": "ADANI"
+        },
+        {
+          "word": "5D",
+          "guess": "TATA"
+        },
+        {
+          "word": "4D",
+          "guess": "PANT"
+        },
+        {
+          "word": "6D",
+          "guess": "NIFTY"
+        },
+        {
+          "word": "8A",
+          "guess": "PRIYANSH"
+        },
+        {
+          "word": "3D",
+          "guess": "PRIYANSH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ADANI"
+        },
+        {
+          "word": "6D",
+          "guess": "NIFTY"
+        },
+        {
+          "word": "5D",
+          "guess": "TATA"
+        },
+        {
+          "word": "2A",
+          "guess": "VEENA"
+        },
+        {
+          "word": "3D",
+          "guess": "PRIYANSH"
+        },
+        {
+          "word": "8A",
+          "guess": "PRIYANSH"
+        },
+        {
+          "word": "4D",
+          "guess": "MANKAL"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

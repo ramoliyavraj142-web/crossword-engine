@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#SUMITOMO",
+    "###Y#####",
+    "SENSEX##B",
+    "A##U##N#H",
+    "M##RABADA",
+    "S##U##G#R",
+    "O#####P#A",
+    "N#####U#T",
+    "###BUMRAH"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "SUMITOMO",
+      "clue": "Japanese banking corporation approving a massive investment in Yes Bank.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Yes Bank Board approves ₹53,180 crore investment by Japan’s SMBC",
+        "url": "https://www.thehindu.com/business/yes-bank-board-approves-53180-crore-investment-by-japans-smbc/article71873557.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "MYSURU",
+      "clue": "City where administrative reasons forced race cancellations.",
+      "topic": "sports",
+      "source": {
+        "title": "Mysuru races for Wednesday cancelled",
+        "url": "https://www.thehindu.com/sport/races/mysuru-races-for-wednesday-cancelled/article71873349.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "SENSEX",
+      "clue": "BSE index that fell nearly 758 points ahead of U.S. Fed minutes.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Markets reverse early gains, fall 0.8% ahead of U.S. Fed minutes",
+        "url": "https://www.thehindu.com/business/markets-fall-for-second-day-amid-bank-stock-sell-off-us-fed-rate-hike-fears-sensex-down-635-points/article71872502.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "SAMSON",
+      "clue": "Player whose pyrotechnics inspired a successful T20 World Cup defence.",
+      "topic": "sports",
+      "source": {
+        "title": "It has been a rollercoaster ride for India in sport in 2026",
+        "url": "https://www.thehindu.com/sport/it-has-been-a-rollercoaster-ride-for-india-in-sport-in-2026/article71872548.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "BHARATH",
+      "clue": "Choreographer behind the 'Moksha Margam' Bharatanatyam production.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Srekala Bharath reimagines the margam through a spiritual narrative",
+        "url": "https://www.thehindu.com/entertainment/dance/srekala-bharath-moksha-margam-bharatanatyam-review/article71864726.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "NAGPUR",
+      "clue": "City where the Border-Gavaskar Trophy series opener begins.",
+      "topic": "sports",
+      "source": {
+        "title": "Jasprit Bumrah expected to play at least first three Tests of BGT",
+        "url": "https://www.thehindu.com/sport/cricket/jasprit-bumrah-expected-to-play-at-least-first-three-tests-of-bgt/article71872657.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "RABADA",
+      "clue": "Pace bowler whose hostile spell hurried England batsmen into poor shots.",
+      "topic": "sports",
+      "source": {
+        "title": "England mull batting order change after thrashing by South Africa",
+        "url": "https://www.thehindu.com/sport/cricket/england-mull-batting-order-change-after-thrashing-by-south-africa/article71874010.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "BUMRAH",
+      "clue": "Pacer whose workload has been carefully managed by selectors.",
+      "topic": "sports",
+      "source": {
+        "title": "Jasprit Bumrah expected to play at least first three Tests of BGT",
+        "url": "https://www.thehindu.com/sport/cricket/jasprit-bumrah-expected-to-play-at-least-first-three-tests-of-bgt/article71872657.ece",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "6A",
+          "guess": "RABADA"
+        },
+        {
+          "word": "5D",
+          "guess": "NAGPUR"
+        },
+        {
+          "word": "3D",
+          "guess": "SAMSON"
+        },
+        {
+          "word": "1A",
+          "guess": "SMBC"
+        },
+        {
+          "word": "2D",
+          "guess": "MYSURU"
+        },
+        {
+          "word": "4D",
+          "guess": "BHARATH"
+        },
+        {
+          "word": "3A",
+          "guess": "SENSEX"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SMBC"
+        },
+        {
+          "word": "7A",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "2D",
+          "guess": "MYSURU"
+        },
+        {
+          "word": "3A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "4D",
+          "guess": "BHARATH"
+        },
+        {
+          "word": "6A",
+          "guess": "RABADA"
+        },
+        {
+          "word": "5D",
+          "guess": "PERTH"
+        },
+        {
+          "word": "3D",
+          "guess": "SAMSON"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SUMITOMO"
+        },
+        {
+          "word": "2D",
+          "guess": "MYSURU"
+        },
+        {
+          "word": "3A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "7A",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "5D",
+          "guess": "PERTH"
+        },
+        {
+          "word": "6A",
+          "guess": "RABADA"
+        },
+        {
+          "word": "4D",
+          "guess": "BHARATH"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

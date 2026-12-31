@@ -1,0 +1,10 @@
+{
+  "difficulty": 1,
+  "topic_mix": {
+    "sports": 3,
+    "entertainment": 2,
+    "current_affairs": 3
+  },
+  "clue_guidance": "Clear, fun clues of at most 14 words with highly transparent, unambiguous context for headline-only readers to prevent consecutive misses.",
+  "answer_guidance": "Well-known names and central terms that prevent spelling traps and obscure synonyms."
+}

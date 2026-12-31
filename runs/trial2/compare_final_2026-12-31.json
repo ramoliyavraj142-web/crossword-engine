@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final",
+  "news_date": "2026-12-31",
+  "grid": [
+    "###GANDHI",
+    "####D#I#S",
+    "####I#N#T",
+    "S#B#T#D#A",
+    "C#O#H#I#N",
+    "A#U#Y#G#B",
+    "MANGALURU",
+    "##C###L#L",
+    "#TEZU####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "GANDHI",
+      "clue": "Opposition leader who alleged the delimitation panel is a fraud.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delimitation Commission: Rahul Gandhi says ‘Modi, Shah already have report ready’; questions Justice Sharma’s appointment",
+        "url": "https://www.thehindu.com/news/national/delimitation-commission-rahul-gandhi-slams-modi-shah-gyanesh-justice-sharma/article71875767.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "ADITHYA",
+      "clue": "Husband who helps singer Anju Joseph manage things.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Singer Anju Joseph on her journey, live shows and being candid about her mental health",
+        "url": "https://www.thehindu.com/entertainment/music/singer-anju-joseph-stage-shows-candid-mental-health-discussions/article71872345.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "DINDIGUL",
+      "clue": "District where reflective thermoplastic road markings are installed on NH-45.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reflective thermoplastic road markings installed on NH-45 to protect slender lorises in Dindigul",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/reflective-thermoplastic-road-markings-installed-on-nh-45-to-protect-slender-lorises-in-dindigul/article71868996.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ISTANBUL",
+      "clue": "City where the World Rapid and Blitz Championship concluded.",
+      "topic": "sports",
+      "source": {
+        "title": "After controversy in semis, Magnus Carlsen claims 10th World Blitz title",
+        "url": "https://indianexpress.com/article/sports/chess/controversy-magnus-carlsen-10th-world-blitz-championship-11027524/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "SCAM",
+      "clue": "What Kane Williamson initially dismissed his knighthood notification letter as.",
+      "topic": "sports",
+      "source": {
+        "title": "New Zealand great Kane Williamson knighted for services to cricket",
+        "url": "https://www.thehindu.com/sport/cricket/new-zealand-great-kane-williamson-knighted-for-services-to-cricket/article71875258.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "BOUNCE",
+      "clue": "Variable surface characteristic that helped bowlers claim 4/20.",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa crush India by 7 wickets to take women’s T20I series 2-1",
+        "url": "https://www.thehindu.com/sport/cricket/south-africa-crush-india-by-7-wickets-to-take-womens-t20i-series-2-1/article71874115.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "MANGALURU",
+      "clue": "Destination city for Anju Joseph before traveling to Thiruvananthapuram.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Singer Anju Joseph on her journey, live shows and being candid about her mental health",
+        "url": "https://www.thehindu.com/entertainment/music/singer-anju-joseph-stage-shows-candid-mental-health-discussions/article71872345.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "TEZU",
+      "clue": "District headquarters in Arunachal Pradesh cautioned about a roaming tiger.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Beware of roaming tiger, Arunachal town warned",
+        "url": "https://www.thehindu.com/news/national/arunachal-pradesh/beware-of-roaming-tiger-arunachal-town-warned/article71865064.ece",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "SCAM"
+        },
+        {
+          "word": "4D",
+          "guess": "ISTANBUL"
+        },
+        {
+          "word": "6D",
+          "guess": "BOUNCE"
+        },
+        {
+          "word": "1A",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "8A",
+          "guess": "TEZU"
+        },
+        {
+          "word": "3D",
+          "guess": "DINDIGUL"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "SPAM"
+        },
+        {
+          "word": "1A",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "7A",
+          "guess": "MANGALURU"
+        },
+        {
+          "word": "2D",
+          "guess": "ADITHYA"
+        },
+        {
+          "word": "3D",
+          "guess": "DINDIGUL"
+        },
+        {
+          "word": "8A",
+          "guess": "ANINI"
+        },
+        {
+          "word": "4D",
+          "guess": "NEWYORK"
+        },
+        {
+          "word": "6D",
+          "guess": "SEAMER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "SPAM"
+        },
+        {
+          "word": "1A",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "3D",
+          "guess": "DINDIGUL"
+        },
+        {
+          "word": "8A",
+          "guess": "TEZU"
+        },
+        {
+          "word": "4D",
+          "guess": "NEWYORK"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "SEAMSE"
+        },
+        {
+          "word": "7A",
+          "guess": "HYDERABAD"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 2
+    }
+  ]
+}

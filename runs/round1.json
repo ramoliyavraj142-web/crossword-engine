@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#MINISTRY",
+    "#####R#O#",
+    "####TIKU#",
+    "##S#I##L#",
+    "##H#L##E#",
+    "#GOHAR#T#",
+    "##W#K##T#",
+    "##E####E#",
+    "DURGA####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "MINISTRY",
+      "clue": "MoTA, compiling data on nationwide welfare schemes.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ahead of House debate next week, Government preps its tribal welfare pitch",
+        "url": "https://indianexpress.com/article/india/parliament-debate-tribal-issues-forest-rights-act-claims-pm-janman-da-jgua-11022046/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SRI",
+      "clue": "Lanka, the team India plays against in Pune to close the year.",
+      "topic": "sports",
+      "source": {
+        "title": "Varun, Kuldeep, Washington or Dhir: who is Axar Patel’s T20I spin partner?",
+        "url": "https://indianexpress.com/article/sports/cricket/axar-patel-t20i-spin-partner-india-varun-kuldeep-washington-dhir-11022027/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "ROULETTE",
+      "clue": "Casino game where Rishi Kapoor won four times.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rishi Kapoor passed out in casino after placing a bet, won 4 times: ‘Is this mine?’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/rishi-kapoor-passed-out-casino-after-placing-bet-won-4-times-11021852/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "TIKU",
+      "clue": "Talsania, actor who recalled Rishi Kapoor's love for food and drinks.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rishi Kapoor passed out in casino after placing a bet, won 4 times: ‘Is this mine?’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/rishi-kapoor-passed-out-casino-after-placing-bet-won-4-times-11021852/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "TILAK",
+      "clue": "Varma, vice-captain who backed the right-hander to return to form.",
+      "topic": "sports",
+      "source": {
+        "title": "Shreyas Iyer’s form not a concern as long India are winning, says Tilak Varma",
+        "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-form-tilak-varma-backing-india-sri-lanka-t20i-pune-11021962/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "SHOWER",
+      "clue": "Activity victims were made to do while being filmed.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "American couple held in Rajasthan; groomed, made explicit videos of children: Police",
+        "url": "https://indianexpress.com/article/india/jaipur-police-arrest-american-couple-james-brady-mckneely-shelby-mckneely-alleged-child-grooming-explicit-videos-11022072/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "GOHAR",
+      "clue": "Multan Sultans owner and chief executive defending foreign player pay.",
+      "topic": "sports",
+      "source": {
+        "title": "Six times less than Marsh? Multan Sultans owner tells Pakistani players why they can’t match foreign pay",
+        "url": "https://indianexpress.com/article/sports/cricket/multan-sultans-owner-gohar-shah-defends-psl-overseas-spending-ipl-clash-11022011/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "DURGA",
+      "clue": "Puja scene deleted from Shah Rukh Khan's movie King.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan’s King gets 8 cuts: Durga Puja scene deleted, Suhana’s fight sequence trimmed",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-8-cuts-durga-puja-scene-deleted-shah-rukh-khan-suhana-khan-fight-scene-trimmed-11021947/",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SRI"
+        },
+        {
+          "word": "4D",
+          "guess": "TILAK"
+        },
+        {
+          "word": "6A",
+          "guess": "GOHAR"
+        },
+        {
+          "word": "7A",
+          "guess": "DURGA"
+        },
+        {
+          "word": "3D",
+          "guess": "ROULETTE"
+        },
+        {
+          "word": "4A",
+          "guess": "TICU"
+        },
+        {
+          "word": "5D",
+          "guess": "GROOMED"
+        },
+        {
+          "word": "1A",
+          "guess": "MANTRALAYA"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ROULETTE"
+        },
+        {
+          "word": "4A",
+          "guess": "TIKU"
+        },
+        {
+          "word": "7A",
+          "guess": "DUKGA"
+        },
+        {
+          "word": "4D",
+          "guess": "TILAK"
+        },
+        {
+          "word": "5D",
+          "guess": "GROOMED"
+        },
+        {
+          "word": "2D",
+          "guess": "SRI"
+        },
+        {
+          "word": "6A",
+          "guess": "ALI"
+        },
+        {
+          "word": "1A",
+          "guess": "TRIBALS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MINISTRY"
+        },
+        {
+          "word": "3D",
+          "guess": "ROULETTE"
+        },
+        {
+          "word": "6A",
+          "guess": "ALI"
+        },
+        {
+          "word": "2D",
+          "guess": "SRI"
+        },
+        {
+          "word": "4A",
+          "guess": "TIKU"
+        },
+        {
+          "word": "5D",
+          "guess": "SHOWER"
+        },
+        {
+          "word": "4D",
+          "guess": "TILAK"
+        },
+        {
+          "word": "7A",
+          "guess": "DURGA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

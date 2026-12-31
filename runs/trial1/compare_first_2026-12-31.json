@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "first",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#####SCAM",
+    "########O",
+    "###B####H",
+    "###O##M#A",
+    "#R#D#SEON",
+    "#O#H##D#L",
+    "#D#ARJUNA",
+    "#R#N##S#L",
+    "SIKANDAR#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "SCAM",
+      "clue": "What Williamson initially dismissed his knighthood notification letters as.",
+      "topic": "sports",
+      "source": {
+        "title": "New Zealand great Kane Williamson knighted for services to cricket",
+        "url": "https://www.thehindu.com/sport/cricket/new-zealand-great-kane-williamson-knighted-for-services-to-cricket/article71875258.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "MOHANLAL",
+      "clue": "Veteran Malayalam actor who starred alongside Mammootty in Patriot.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Top 5 Malayalam films of 2026: ‘Bethlehem Kudumba Unit,’ ‘Balan The Boy’, and more",
+        "url": "https://www.thehindu.com/entertainment/movies/top-5-best-malayalam-movies-of-2026-bethlehem-kudumba-unit-balan-the-boy/article71867981.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "BODHANA",
+      "clue": "Eleven-year-old chess player involved in an incorrect draw claim controversy.",
+      "topic": "sports",
+      "source": {
+        "title": "Arbiters for World Blitz under fire after allowing incorrect draw claim against Bodhana",
+        "url": "https://indianexpress.com/article/sports/chess/world-blitz-arbiters-under-fire-bodhana-sivanandan-zhu-jiner-11027780/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "MEDUSA",
+      "clue": "Part of the title of an exhibit created by an Italian artist in Kerala.",
+      "topic": "entertainment",
+      "source": {
+        "title": "A multi-media art exhibition in Thiruvananthapuram, where structures are shelters and cages",
+        "url": "https://www.thehindu.com/entertainment/art/a-art-exhibition-in-thiruvananthapuram-egg-nest-house-country-universe/article71872145.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "RODRI",
+      "clue": "Spain captain who stopped Messi during the World Cup.",
+      "topic": "sports",
+      "source": {
+        "title": "Sanju Samson, Kumkum Mohod, Antonelli, Haaland: Indian Express writers reflect on 2026",
+        "url": "https://indianexpress.com/article/sports/sanju-samson-kumkum-antonelli-haaland-world-cup-best-moments-2026-11027750/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "SEON",
+      "clue": "Part of the name of the actor starring in Can This Love Be Translated?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kim Seon-ho interview: On ‘Can This Love Be Translated?’ and all things romance",
+        "url": "https://www.thehindu.com/entertainment/movies/kim-seon-ho-interview-can-this-love-be-translated-go-youn-jung-yoo-young-eun-netflix-kdrama/article70564852.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "ARJUNA",
+      "clue": "Award-winning former sailor and NSB member Pushpendra Garg.",
+      "topic": "sports",
+      "source": {
+        "title": "When federations comply with the Act, most of the problems will be resolved: NSB chairman Chaturvedi",
+        "url": "https://www.thehindu.com/sport/when-federations-comply-with-the-act-most-of-the-problems-will-be-resolved-nsb-chairman-chaturvedi/article71874152.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SIKANDAR",
+      "clue": "First name of the man leading the visiting African team.",
+      "topic": "sports",
+      "source": {
+        "title": "India vs. Zimbabwe ODIs: Final hurrah at home for RoKo?",
+        "url": "https://www.thehindu.com/sport/cricket/final-hurrah-at-home-for-roko/article71874109.ece",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SCAM"
+        },
+        {
+          "word": "3D",
+          "guess": "BODHANA"
+        },
+        {
+          "word": "5D",
+          "guess": "RODRI"
+        },
+        {
+          "word": "8A",
+          "guess": "SIKANDAR"
+        },
+        {
+          "word": "7A",
+          "guess": "ARJUNA"
+        },
+        {
+          "word": "6A",
+          "guess": "KIM"
+        },
+        {
+          "word": "2D",
+          "guess": "MAMMOOTTY"
+        },
+        {
+          "word": "4D",
+          "guess": "SHAGUN"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SPAM"
+        },
+        {
+          "word": "3D",
+          "guess": "BODHANA"
+        },
+        {
+          "word": "6A",
+          "guess": "SEON"
+        },
+        {
+          "word": "4D",
+          "guess": "NEST"
+        },
+        {
+          "word": "2D",
+          "guess": "MOHANLAL"
+        },
+        {
+          "word": "7A",
+          "guess": "ADMIRAL"
+        },
+        {
+          "word": "8A",
+          "guess": "TEMBA"
+        },
+        {
+          "word": "5D",
+          "guess": "RAMOS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SPAM"
+        },
+        {
+          "word": "3D",
+          "guess": "BODHANA"
+        },
+        {
+          "word": "6A",
+          "guess": "SEON"
+        },
+        {
+          "word": "8A",
+          "guess": "TEMBA"
+        },
+        {
+          "word": "7A",
+          "guess": "ADMIRAL"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "SHELTER"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 2
+    }
+  ]
+}

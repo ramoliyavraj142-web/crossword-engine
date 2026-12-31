@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-28",
+  "grid": [
+    "T#K######",
+    "A#E###M#M",
+    "R#R###A#I",
+    "ANAND#S#T",
+    "N#L#I#A#C",
+    "T#A#S#B#H",
+    "I##PALACE",
+    "N###S###L",
+    "O#EPIGRAL"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "TARANTINO",
+      "clue": "Quentin wrote the script for 'The Further Mis-Adventures of Cliff Booth'.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘The Further Mis-Adventures of Cliff Booth’ movie review: Brad Pitt coasts on a tide of sunshine, stellar sound and sparkling dialogue",
+        "url": "https://www.thehindu.com/entertainment/movies/the-further-mis-adventures-of-cliff-booth-movie-review-brad-pitt-quentin-tarantino-david-fincher-once-upon-a-time-in-hollywood/article71864757.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "KERALA",
+      "clue": "The experienced blocker did not get the opportunity to represent this State.",
+      "topic": "sports",
+      "source": {
+        "title": "PVL: Senior pro Akhin back with a bang",
+        "url": "https://www.thehindu.com/sport/pvl-senior-pro-akhin-back-with-a-bang/article71865518.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "MASABA",
+      "clue": "This designer's solo showcase celebrated tropical cheer and heritage craft.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Masaba Gupta’s three-act solo showcase celebrates tropical cheer, heritage craft and evolving design",
+        "url": "https://www.thehindu.com/life-and-style/fashion/masaba-guptas-three-act-solo-showcase-celebrates-tropical-cheer-heritage-craft-and-evolving-design/article71853014.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "MITCHELL",
+      "clue": "Daryl shared in a 126-run sixth wicket partnership with Tom Blundell.",
+      "topic": "sports",
+      "source": {
+        "title": "Blundell century puts New Zealand in charge of third Australia Test",
+        "url": "https://www.thehindu.com/sport/cricket/blundell-century-puts-new-zealand-in-charge-of-third-australia-test/article71866385.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "ANAND",
+      "clue": "V. Pranav became only the second Indian man to win the title after this great player.",
+      "topic": "sports",
+      "source": {
+        "title": "World rapid chess championship: Undefeated Pranav crowned champion",
+        "url": "https://www.thehindu.com/sport/world-rapid-chess-championship-pranav-crowned-champion/article71866364.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "DISASI",
+      "clue": "Axel punished poor marking to head Palace's late equaliser.",
+      "topic": "sports",
+      "source": {
+        "title": "Arteta fumes at sloppy Arsenal after Palace draw",
+        "url": "https://www.thehindu.com/sport/football/arteta-fumes-at-sloppy-arsenal-after-palace-draw/article71866391.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "PALACE",
+      "clue": "Crystal team rescued a draw against the Premier League leaders on Sunday.",
+      "topic": "sports",
+      "source": {
+        "title": "Arteta fumes at sloppy Arsenal after Palace draw",
+        "url": "https://www.thehindu.com/sport/football/arteta-fumes-at-sloppy-arsenal-after-palace-draw/article71866391.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "EPIGRAL",
+      "clue": "Company chief Maulik Patel discussed the need for chemical import infrastructure.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India’s chemical import-substitution push needs infrastructure first, says Epigral chief",
+        "url": "https://www.thehindu.com/business/indias-chemical-import-substitution-push-needs-infrastructure-first-says-epigral-chief/article71865680.ece",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "ANAND"
+        },
+        {
+          "word": "6D",
+          "guess": "DISASI"
+        },
+        {
+          "word": "7A",
+          "guess": "PALACE"
+        },
+        {
+          "word": "2D",
+          "guess": "KERALA"
+        },
+        {
+          "word": "4D",
+          "guess": "MITCHELL"
+        },
+        {
+          "word": "3D",
+          "guess": "MASABA"
+        },
+        {
+          "word": "8A",
+          "guess": "EPIGRAL"
+        },
+        {
+          "word": "1D",
+          "guess": "TARANTINO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "MASABA"
+        },
+        {
+          "word": "1D",
+          "guess": "TARANTINO"
+        },
+        {
+          "word": "7A",
+          "guess": "CRYSTAL"
+        },
+        {
+          "word": "5A",
+          "guess": "ANAND"
+        },
+        {
+          "word": "8A",
+          "guess": "EPIGRAL"
+        },
+        {
+          "word": "6D",
+          "guess": "DAIKI"
+        },
+        {
+          "word": "4D",
+          "guess": "MITCHELL"
+        },
+        {
+          "word": "2D",
+          "guess": "ANDHRA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "VISWANATHAN"
+        },
+        {
+          "word": "3D",
+          "guess": "MASABA"
+        },
+        {
+          "word": "8A",
+          "guess": "EPIGRAL"
+        },
+        {
+          "word": "7A",
+          "guess": "PALACE"
+        },
+        {
+          "word": "1D",
+          "guess": "TARANTINO"
+        },
+        {
+          "word": "6D",
+          "guess": "TREADI"
+        },
+        {
+          "word": "4D",
+          "guess": "MITCHELL"
+        },
+        {
+          "word": "2D",
+          "guess": "PUNJAB"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

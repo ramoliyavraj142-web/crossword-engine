@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final",
+  "news_date": "2026-12-31",
+  "grid": [
+    "##G#####H",
+    "##ADITHYA",
+    "##R##H##A",
+    "##GUREL#L",
+    "#####A##A",
+    "##CAPTAIN",
+    "##O##R##D",
+    "##I##E###",
+    "##RUNS###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "GARG",
+      "clue": "Commodore Pushpendra is a Khel Ratna and Arjuna award-winning sailor.",
+      "topic": "sports",
+      "source": {
+        "title": "When federations comply with the Act, most of the problems will be resolved: NSB chairman Chaturvedi",
+        "url": "https://www.thehindu.com/sport/when-federations-comply-with-the-act-most-of-the-problems-will-be-resolved-nsb-chairman-chaturvedi/article71874152.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "HAALAND",
+      "clue": "Norway striker whose brace knocked Brazil out of the World Cup.",
+      "topic": "sports",
+      "source": {
+        "title": "Sanju Samson, Kumkum Mohod, Antonelli, Haaland: Indian Express writers reflect on 2026",
+        "url": "https://indianexpress.com/article/sports/sanju-samson-kumkum-antonelli-haaland-world-cup-best-moments-2026-11027750/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "ADITHYA",
+      "clue": "Husband of singer Anju Joseph who helps manage her schedule.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Singer Anju Joseph on her journey, live shows and being candid about her mental health",
+        "url": "https://www.thehindu.com/entertainment/music/singer-anju-joseph-stage-shows-candid-mental-health-discussions/article71872345.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "THEATRES",
+      "clue": "Over 190 Malayalam films were released here in 2026.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Top 5 Malayalam films of 2026: ‘Bethlehem Kudumba Unit,’ ‘Balan The Boy’, and more",
+        "url": "https://www.thehindu.com/entertainment/movies/top-5-best-malayalam-movies-of-2026-bethlehem-kudumba-unit-balan-the-boy/article71867981.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "GUREL",
+      "clue": "18-year-old Turkish Grandmaster who reached the World Blitz final.",
+      "topic": "sports",
+      "source": {
+        "title": "After controversy in semis, Magnus Carlsen claims 10th World Blitz title",
+        "url": "https://indianexpress.com/article/sports/chess/controversy-magnus-carlsen-10th-world-blitz-championship-11027524/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "CAPTAIN",
+      "clue": "Kane Williamson is a former New Zealand test leader.",
+      "topic": "sports",
+      "source": {
+        "title": "New Zealand great Kane Williamson knighted for services to cricket",
+        "url": "https://www.thehindu.com/sport/cricket/new-zealand-great-kane-williamson-knighted-for-services-to-cricket/article71875258.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "COIR",
+      "clue": "A tinted web of this fibrous material was cast across the exhibition room.",
+      "topic": "entertainment",
+      "source": {
+        "title": "A multi-media art exhibition in Thiruvananthapuram, where structures are shelters and cages",
+        "url": "https://www.thehindu.com/entertainment/art/a-art-exhibition-in-thiruvananthapuram-egg-nest-house-country-universe/article71872145.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "RUNS",
+      "clue": "Williamson scored over 19,000 of these across all three formats.",
+      "topic": "sports",
+      "source": {
+        "title": "New Zealand great Kane Williamson knighted for services to cricket",
+        "url": "https://www.thehindu.com/sport/cricket/new-zealand-great-kane-williamson-knighted-for-services-to-cricket/article71875258.ece",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "CAPTAIN"
+        },
+        {
+          "word": "7A",
+          "guess": "RUNS"
+        },
+        {
+          "word": "5A",
+          "guess": "GUREL"
+        },
+        {
+          "word": "1D",
+          "guess": "GARG"
+        },
+        {
+          "word": "2D",
+          "guess": "HAALAND"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "COIR"
+        },
+        {
+          "word": "4D",
+          "guess": "KERALAM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "ADITHYA"
+        },
+        {
+          "word": "6A",
+          "guess": "CAPTAIN"
+        },
+        {
+          "word": "7A",
+          "guess": "RUNS"
+        },
+        {
+          "word": "6D",
+          "guess": "COIR"
+        },
+        {
+          "word": "4D",
+          "guess": "THEATRES"
+        },
+        {
+          "word": "5A",
+          "guess": "YAGIZ"
+        },
+        {
+          "word": "2D",
+          "guess": "HAALAND"
+        },
+        {
+          "word": "1D",
+          "guess": "SAIL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "CAPTAIN"
+        },
+        {
+          "word": "7A",
+          "guess": "RUNS"
+        },
+        {
+          "word": "5A",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "6D",
+          "guess": "COIR"
+        },
+        {
+          "word": "2D",
+          "guess": "HAALAND"
+        },
+        {
+          "word": "3A",
+          "guess": "ANTONIO"
+        },
+        {
+          "word": "4D",
+          "guess": "WOODLANDS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

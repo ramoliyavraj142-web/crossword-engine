@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-28",
+  "grid": [
+    "S#AKHIN##",
+    "E#T####R#",
+    "N#L##B#U#",
+    "SHASHANK#",
+    "E#N##V#M#",
+    "X##MAULIK",
+    "#####M#N#",
+    "MASABA#I#",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "SENSEX",
+      "clue": "BSE benchmark index that climbed 340 points.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Stock markets rebound on value buying; Sensex climbs 340 points, Nifty ends near 25,400",
+        "url": "https://www.thehindu.com/business/markets/stock-markets-rebound-on-value-buying-sensex-climbs-340-points-nifty-ends-near-25400/article71864812.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "AKHIN",
+      "clue": "Senior pro blocker who starred in the PVL.",
+      "topic": "sports",
+      "source": {
+        "title": "PVL: Senior pro Akhin back with a bang",
+        "url": "https://www.thehindu.com/sport/pvl-senior-pro-akhin-back-with-a-bang/article71865518.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "ATLAN",
+      "clue": "Director of the French-Italian coming-of-age drama La Gradiva.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘La Gradiva’ movie review: Bellissima, Marine Atlan",
+        "url": "https://www.thehindu.com/entertainment/movies/la-gradiva-movie-review-marine-atlan-2026-coming-of-age/article71864721.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "RUKMINI",
+      "clue": "Legendary figure who choreographed Kurmavataram in 1974.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Works that keep alive Kalakshetra’s theatrical legacy",
+        "url": "https://www.thehindu.com/entertainment/dance/works-that-keep-alive-kalakshetras-theatrical-legacy/article71864423.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "BAVUMA",
+      "clue": "South Africa captain who hit 56 against England.",
+      "topic": "sports",
+      "source": {
+        "title": "Bedingham hits 182 as South Africa dominate 2nd Test against England",
+        "url": "https://www.thehindu.com/sport/cricket/bedingham-hits-182-as-south-africa-dominate-2nd-test-against-england/article71866388.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "SHASHANK",
+      "clue": "Actor playing a cowboy looking for his lost guitar in Mumbai.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shashank Arora: ‘Cinema is not a means of sustenance for me’",
+        "url": "https://www.thehindu.com/entertainment/movies/shashank-arora-oscars-2027-getar-hero-superboys-of-malegaon-titli-dibakar-banerjee-tees/article71864728.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "MAULIK",
+      "clue": "Epigral chief highlighting chemical import substitution needs.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India’s chemical import-substitution push needs infrastructure first, says Epigral chief",
+        "url": "https://www.thehindu.com/business/indias-chemical-import-substitution-push-needs-infrastructure-first-says-epigral-chief/article71865680.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "MASABA",
+      "clue": "Designer known for iconic camera prints and evolving design.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Masaba Gupta’s three-act solo showcase celebrates tropical cheer, heritage craft and evolving design",
+        "url": "https://www.thehindu.com/life-and-style/fashion/masaba-guptas-three-act-solo-showcase-celebrates-tropical-cheer-heritage-craft-and-evolving-design/article71853014.ece",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "AKHIN"
+        },
+        {
+          "word": "1D",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "4D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "5A",
+          "guess": "SHASHANK"
+        },
+        {
+          "word": "2D",
+          "guess": "ATLAN"
+        },
+        {
+          "word": "6A",
+          "guess": "MAHESH"
+        },
+        {
+          "word": "7A",
+          "guess": "MASABA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "7A",
+          "guess": "MASABA"
+        },
+        {
+          "word": "2A",
+          "guess": "AKHIN"
+        },
+        {
+          "word": "2D",
+          "guess": "ATLAN"
+        },
+        {
+          "word": "3D",
+          "guess": "RUKMINI"
+        },
+        {
+          "word": "5A",
+          "guess": "SHASHANK"
+        },
+        {
+          "word": "6A",
+          "guess": "MAULIK"
+        },
+        {
+          "word": "4D",
+          "guess": "BAUWMA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "6A",
+          "guess": "MAULIK"
+        },
+        {
+          "word": "2A",
+          "guess": "AKHIN"
+        },
+        {
+          "word": "5A",
+          "guess": "SHASHANK"
+        },
+        {
+          "word": "7A",
+          "guess": "MASABA"
+        },
+        {
+          "word": "2D",
+          "guess": "ATLAN"
+        },
+        {
+          "word": "4D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "3D",
+          "guess": "KADHIR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

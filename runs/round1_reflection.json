@@ -1,0 +1,14 @@
+{
+  "diagnosis": "The sports fan scored 5/8 and gave up early due to consecutive misses on trickier current affairs and entertainment clues. The entertainment fan scored 4/8, missing a few specific names and terms. The current affairs fan did well at 7/8. Overall, the balance is close, but entertainment and sports need slightly more accessible answers to prevent early give-ups.",
+  "change": "Difficulty 2 -> 2 (average 5.3/8). Adjust clue guidance to be slightly more direct for niche names and terms while keeping them fun, ensuring readers do not get stuck with consecutive misses.",
+  "strategy": {
+    "difficulty": 2,
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 2
+    },
+    "clue_guidance": "Clear, fun clues of at most 14 words with slightly more accessible cross-references.",
+    "answer_guidance": "Well-known names and central terms that prevent spelling traps and obscure synonyms."
+  }
+}

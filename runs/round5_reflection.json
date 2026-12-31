@@ -1,0 +1,14 @@
+{
+  "diagnosis": "Scores are close to the target of 5-6 out of 8 for everyone (sports_fan: 7, entertainment_fan: 6, current_affairs_fan: 5), with no one hitting their consecutive miss limit. The current difficulty 1 setting and topic mix of 3 sports, 2 entertainment, and 3 current affairs are working well to balance success rates across all personas.",
+  "change": "Difficulty 1 -> 1 (average 6.0/8). Difficulty 1 -> 1 (average 6.0/8). Maintain the current topic mix and clue guidance as they successfully keep all persona scores within or very close to the 5-6 target range without triggering any give-up limits.",
+  "strategy": {
+    "difficulty": 1,
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "clue_guidance": "Clear, fun clues of at most 14 words with highly transparent, unambiguous context for headline-only readers to prevent consecutive misses.",
+    "answer_guidance": "Well-known names and central terms that prevent spelling traps and obscure synonyms."
+  }
+}

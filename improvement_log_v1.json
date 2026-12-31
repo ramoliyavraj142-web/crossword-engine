@@ -1,0 +1,152 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-26",
+    "scores": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    },
+    "off_target": 2,
+    "diagnosis": "All personas solved between 6 and 7 clues, successfully meeting the target range of 5 or 6 out of 8. The current topic mix and clue guidance are performing very well.",
+    "change": "Maintain the current successful strategy with minimal adjustments, ensuring clues remain engaging and under 14 words.",
+    "strategy_used": {
+      "topic_mix": {
+        "sports": 3,
+        "entertainment": 3,
+        "current_affairs": 2
+      },
+      "clue_guidance": "Clear, fun clue of at most 14 words. Medium difficulty.",
+      "answer_guidance": "Names and terms that are central to the story."
+    },
+    "next_strategy": {
+      "topic_mix": {
+        "sports": 3,
+        "entertainment": 3,
+        "current_affairs": 2
+      },
+      "clue_guidance": "Clear, fun clue of at most 14 words. Medium difficulty.",
+      "answer_guidance": "Names and terms that are central to the story."
+    }
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-27",
+    "scores": {
+      "sports_fan": 7,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 5
+    },
+    "off_target": 2,
+    "diagnosis": "Sports fan scored 7 (above target 5-6), entertainment fan scored 4 (below target 5-6), and current affairs fan scored 5 (on target). Entertainment fan struggled with cross-topic sports items due to headline-only reading.",
+    "change": "Adjust topic mix slightly to balance the puzzle accessibility while keeping clues under 14 words and maintaining overall engagement.",
+    "strategy_used": {
+      "topic_mix": {
+        "sports": 3,
+        "entertainment": 3,
+        "current_affairs": 2
+      },
+      "clue_guidance": "Clear, fun clue of at most 14 words. Medium difficulty.",
+      "answer_guidance": "Names and terms that are central to the story."
+    },
+    "next_strategy": {
+      "topic_mix": {
+        "sports": 2,
+        "entertainment": 4,
+        "current_affairs": 2
+      },
+      "clue_guidance": "Clear, fun clues of at most 14 words. Medium difficulty.",
+      "answer_guidance": "Names and terms that are central to the story."
+    }
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-28",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 7
+    },
+    "off_target": 2,
+    "diagnosis": "All personas achieved scores of 6 or 7 out of 8, successfully hitting the target range of 5 to 6 without any persona giving up. The current mix and clue difficulty are well-calibrated.",
+    "change": "Maintain the current topic mix and strategy, ensuring clues remain engaging, clear, and strictly under 14 words.",
+    "strategy_used": {
+      "topic_mix": {
+        "sports": 2,
+        "entertainment": 4,
+        "current_affairs": 2
+      },
+      "clue_guidance": "Clear, fun clues of at most 14 words. Medium difficulty.",
+      "answer_guidance": "Names and terms that are central to the story."
+    },
+    "next_strategy": {
+      "topic_mix": {
+        "sports": 2,
+        "entertainment": 4,
+        "current_affairs": 2
+      },
+      "clue_guidance": "Clear, fun clues of at most 14 words. Medium difficulty.",
+      "answer_guidance": "Names and terms that are central to the story."
+    }
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-29",
+    "scores": {
+      "sports_fan": 8,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 8
+    },
+    "off_target": 6,
+    "diagnosis": "All personas solved all 8 clues, exceeding the target of 5 to 6 solved. The current topic mix and clue style are a bit too easy, allowing full completion across the board.",
+    "change": "Increase the difficulty slightly by making clues slightly more challenging while keeping them under 14 words to bring scores down closer to the 5-6 target.",
+    "strategy_used": {
+      "topic_mix": {
+        "sports": 2,
+        "entertainment": 4,
+        "current_affairs": 2
+      },
+      "clue_guidance": "Clear, fun clues of at most 14 words. Medium difficulty.",
+      "answer_guidance": "Names and terms that are central to the story."
+    },
+    "next_strategy": {
+      "topic_mix": {
+        "sports": 3,
+        "entertainment": 3,
+        "current_affairs": 2
+      },
+      "clue_guidance": "Slightly more challenging, fun clues of at most 14 words to increase difficulty.",
+      "answer_guidance": "Names and terms that are central to the story."
+    }
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-30",
+    "scores": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "off_target": 1,
+    "diagnosis": "Scores are close to the target of 5-6 solved per persona, with sports_fan at 7, entertainment_fan at 6, and current_affairs_fan at 6. The current difficulty and topic mix are working well, but a tiny adjustment can help bring the sports fan down closer to the target range.",
+    "change": "Maintain the current topic mix and slightly increase clue subtlety to bring down high scores while keeping clues under 14 words.",
+    "strategy_used": {
+      "topic_mix": {
+        "sports": 3,
+        "entertainment": 3,
+        "current_affairs": 2
+      },
+      "clue_guidance": "Slightly more challenging, fun clues of at most 14 words to increase difficulty.",
+      "answer_guidance": "Names and terms that are central to the story."
+    },
+    "next_strategy": {
+      "topic_mix": {
+        "sports": 3,
+        "entertainment": 3,
+        "current_affairs": 2
+      },
+      "clue_guidance": "Slightly more nuanced, fun clues of at most 14 words to fine-tune difficulty.",
+      "answer_guidance": "Names and terms that are central to the story."
+    }
+  }
+]

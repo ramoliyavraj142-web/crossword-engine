@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-29",
+  "grid": [
+    "A########",
+    "L####J#G#",
+    "E#RABADA#",
+    "X####I#N#",
+    "ACTION#G#",
+    "#R#####S#",
+    "CONFLICT#",
+    "#W#####E#",
+    "INVESTORS"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "ALEXA",
+      "clue": "PV Vasudev asks his voice assistant what time it is.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Close Enough’: A father’s portrayal through a daughter’s lens",
+        "url": "https://www.thehindu.com/entertainment/movies/close-enough-documentary-a-fathers-portrayal-daughters-lens-blindness-archana-vasudev/article71867827.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "JAIN",
+      "clue": "Divyanshi won the girls' U-15 title in Hong Kong squash.",
+      "topic": "sports",
+      "source": {
+        "title": "Divyanshi Jain wins girls' U-15 title in Hong Kong squash",
+        "url": "https://www.thehindu.com/sport/other-sports/divyanshi-jain-wins-girls-u-15-title-in-hong-kong-squash/article71870097.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "GANGSTER",
+      "clue": "A film character who rediscovered his inner child this year.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Top 10 Tamil films of 2026: ‘Dorothy,’ ‘Baththa,’ ‘Irandu Vaanam’ and more",
+        "url": "https://www.thehindu.com/entertainment/movies/top-10-best-tamil-films-2026-dorothy-baththa-irandu-vaanam-makkal-kaavalan/article71864573.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "RABADA",
+      "clue": "Kagiso finished with identical bowling figures of 4-59 against England.",
+      "topic": "sports",
+      "source": {
+        "title": "Nortje and Rabada lead South Africa to 191-run win over England to level test series",
+        "url": "https://www.thehindu.com/sport/cricket/nortje-and-rabada-lead-south-africa-to-191-run-win-over-england-to-level-test-series/article71870095.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ACTION",
+      "clue": "The film King featured a controversial Durga pandal sequence.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘King’ co-editor Ruben on film runtimes, cutting Shah Rukh Khan’s trailer and his directorial plans",
+        "url": "https://www.thehindu.com/entertainment/movies/king-co-editor-ruben-on-film-runtimes-cutting-shah-rukh-khans-trailer-and-his-directorial-plans/article71867764.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "CROWN",
+      "clue": "Divyanshi clinched this top U-15 title in Hong Kong.",
+      "topic": "sports",
+      "source": {
+        "title": "Divyanshi Jain wins girls' U-15 title in Hong Kong squash",
+        "url": "https://www.thehindu.com/sport/other-sports/divyanshi-jain-wins-girls-u-15-title-in-hong-kong-squash/article71870097.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "CONFLICT",
+      "clue": "A prolonged military situation could disrupt energy shipments.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "U.S. attack on Cuba may have indirect impact on India, say analysts",
+        "url": "https://www.thehindu.com/business/us-attack-on-cuba-may-have-indirect-impact-on-india-say-analysts/article71869876.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "INVESTORS",
+      "clue": "About 13 crore people are registered on the National Stock Exchange.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rethinking the MBA: the growing case for specialised wealth management education",
+        "url": "https://www.thehindu.com/education/rethinking-the-mba-the-growing-case-for-specialised-wealth-management-education/article71868884.ece",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "JAIN"
+        },
+        {
+          "word": "4A",
+          "guess": "RABADA"
+        },
+        {
+          "word": "6D",
+          "guess": "CROWN"
+        },
+        {
+          "word": "5A",
+          "guess": "PATHAN"
+        },
+        {
+          "word": "8A",
+          "guess": "INVESTORS"
+        },
+        {
+          "word": "3D",
+          "guess": "CHAMPION"
+        },
+        {
+          "word": "1D",
+          "guess": "PRANAV"
+        },
+        {
+          "word": "7A",
+          "guess": "BLOCKADE"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "RABADA"
+        },
+        {
+          "word": "5A",
+          "guess": "JAILEE"
+        },
+        {
+          "word": "3D",
+          "guess": "GANGSTER"
+        },
+        {
+          "word": "1D",
+          "guess": "ALEXA"
+        },
+        {
+          "word": "2D",
+          "guess": "JAIN"
+        },
+        {
+          "word": "6D",
+          "guess": "SQUASH"
+        },
+        {
+          "word": "7A",
+          "guess": "BLOCKADE"
+        },
+        {
+          "word": "8A",
+          "guess": "INVESTORS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "NORTJE"
+        },
+        {
+          "word": "2D",
+          "guess": "JAIN"
+        },
+        {
+          "word": "6D",
+          "guess": "SQUASH"
+        },
+        {
+          "word": "7A",
+          "guess": "CONFLICT"
+        },
+        {
+          "word": "5A",
+          "guess": "DURGA"
+        },
+        {
+          "word": "8A",
+          "guess": "INVESTORS"
+        },
+        {
+          "word": "1D",
+          "guess": "SIRI"
+        },
+        {
+          "word": "3D",
+          "guess": "GOLDFING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

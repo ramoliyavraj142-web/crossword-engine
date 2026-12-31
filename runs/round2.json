@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-27",
+  "grid": [
+    "###MAOMAO",
+    "####M#U##",
+    "###SALMAN",
+    "##B#Z#B##",
+    "#BARODA#A",
+    "##N#N#I#X",
+    "##D#####A",
+    "#SRINAGAR",
+    "##A######"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "MAOMAO",
+      "clue": "Scheming little gremlin with an aversion to being perceived in anime.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘The Apothecary Diaries’ Season 3 Cour 1 review: In fine fettle, and still a cut above the court",
+        "url": "https://www.thehindu.com/entertainment/movies/the-apothecary-diaries-season-3-cour-1-review-in-fine-fettle-and-still-a-cut-above-the-court/article71861701.ece",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "AMAZON",
+      "clue": "Company among the top three to secure H-1B visa approvals.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Amazon, Google, Infosys get most H-1B visa approvals in FY 2026: report",
+        "url": "https://www.thehindu.com/news/international/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report/article71861311.ece",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "MUMBAI",
+      "clue": "Fortress that fell in the Vijay Hazare Trophy for Yashasvi Jaiswal.",
+      "topic": "sports",
+      "source": {
+        "title": "Vijay Hazare: Nikin slams 4th straight hundred; Super Over spoils for Hyderabad",
+        "url": "https://indianexpress.com/article/sports/cricket/vijay-hazare-nikin-4th-straight-hundred-super-over-hyderabad-11023206/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "SALMAN",
+      "clue": "Bollywood superstar who celebrated his 61st birthday with Monster makers.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Monster’: Salman Khan’s next with Vamshi Paidipally gets a title and first look; release date out",
+        "url": "https://www.thehindu.com/entertainment/movies/monster-first-look-salman-khan-vamshi-paidipally-nayanthara-vishal-mishra-dil-raju/article71861601.ece",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "BANDRA",
+      "clue": "West location of PVR Le Reve where a birthday celebration took place.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan cuts birthday cake with Monster makers; Nayanthara calls him her ‘favourite human’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khan-cuts-birthday-cake-with-monster-makers-nayanthara-favourite-human-11022879/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "BARODA",
+      "clue": "Syed Mushtaq Ali Trophy champions in a perform-or-perish encounter.",
+      "topic": "sports",
+      "source": {
+        "title": "Vijay Hazare: Nikin slams 4th straight hundred; Super Over spoils for Hyderabad",
+        "url": "https://indianexpress.com/article/sports/cricket/vijay-hazare-nikin-4th-straight-hundred-super-over-hyderabad-11023206/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "AXAR",
+      "clue": "Patel who bowled the final over against Sri Lanka in Pune.",
+      "topic": "sports",
+      "source": {
+        "title": "India vs Sri Lanka 3rd T20I Highlights: IND beat SL by 17 runs, complete 3-0 clean sweep in Pune",
+        "url": "https://indianexpress.com/article/sports/cricket/india-vs-sri-lanka-3rd-t20i-live-score-ind-sl-pune-sooryavanshi-11020175/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "SRINAGAR",
+      "clue": "City with flights cancelled due to ongoing snowfall in the valley.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Kashmir snowfall disrupts road, air traffic; Railways helps 25,000 passengers, announces special trains",
+        "url": "https://indianexpress.com/article/india/kashmir-snowfall-railways-special-trains-11000-passengers-11022760/",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "AXAR"
+        },
+        {
+          "word": "4A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "3D",
+          "guess": "MUMBAI"
+        },
+        {
+          "word": "6A",
+          "guess": "BARODA"
+        },
+        {
+          "word": "2D",
+          "guess": "GOOGLE"
+        },
+        {
+          "word": "8A",
+          "guess": "SRINAGAR"
+        },
+        {
+          "word": "5D",
+          "guess": "BANDRA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "1A",
+          "guess": "MAOMAO"
+        },
+        {
+          "word": "2D",
+          "guess": "AMAZON"
+        },
+        {
+          "word": "5D",
+          "guess": "BANDRA"
+        },
+        {
+          "word": "7D",
+          "guess": "AXAR"
+        },
+        {
+          "word": "8A",
+          "guess": "SRINAGAR"
+        },
+        {
+          "word": "3D",
+          "guess": "MUMBAI"
+        },
+        {
+          "word": "6A",
+          "guess": "BARODA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "AMAZON"
+        },
+        {
+          "word": "4A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "8A",
+          "guess": "SRINAGAR"
+        },
+        {
+          "word": "7D",
+          "guess": "AXAR"
+        },
+        {
+          "word": "1A",
+          "guess": "APOTHECARY"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "5D",
+          "guess": "ANDHERI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

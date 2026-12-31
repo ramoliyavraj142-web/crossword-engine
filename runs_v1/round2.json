@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-27",
+  "grid": [
+    "#MEERUT##",
+    "#A#######",
+    "#L#B##G#R",
+    "#I#A##A#O",
+    "#N#SALMAN",
+    "#G#T##B#I",
+    "BAHAISH#T",
+    "###R##I##",
+    "####SIRAJ"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "MEERUT",
+      "clue": "Hometown of a young businessman who tragically died in Kashmir snow.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meerut youth enters his car to charge phone in Kashmir. Dies as snow buries vehicle",
+        "url": "https://indianexpress.com/article/india/meerut-youth-dies-kashmir-car-buried-snow-11023087/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "MALINGA",
+      "clue": "Batsman who had to sacrifice his wicket after a mix-up for a double.",
+      "topic": "sports",
+      "source": {
+        "title": "India vs Sri Lanka 3rd T20I Highlights: IND beat SL by 17 runs, complete 3-0 clean sweep in Pune",
+        "url": "https://indianexpress.com/article/sports/cricket/india-vs-sri-lanka-3rd-t20i-live-score-ind-sl-pune-sooryavanshi-11020175/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "BASTAR",
+      "clue": "Region where the ruling party swept four tribal seats in civic elections.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "After Assembly vandalism shocker, BJP celebrates Bastar sweep in civic elections",
+        "url": "https://indianexpress.com/article/india/after-assembly-vandalism-shocker-bjp-celebrates-bastar-sweep-in-civic-elections-11023168/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "GAMBHIR",
+      "clue": "India head coach who made a scathing statement on commentators.",
+      "topic": "sports",
+      "source": {
+        "title": "‘Played for 15 years, talked for 50’: Kapil Dev on his respect for Sunil Gavaskar, Ravi Shastri as commentators",
+        "url": "https://indianexpress.com/article/sports/cricket/kapil-dev-sunil-gavaskar-ravi-shastri-harsha-bhogle-gautam-gambhir-commentators-respect-11022702/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "RONIT",
+      "clue": "Actor who plays a cop speaking about a dangerous man in an action film.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Monster’: Salman Khan’s next with Vamshi Paidipally gets a title and first look; release date out",
+        "url": "https://www.thehindu.com/entertainment/movies/monster-first-look-salman-khan-vamshi-paidipally-nayanthara-vishal-mishra-dil-raju/article71861601.ece",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "SALMAN",
+      "clue": "Bollywood superstar who celebrated his 61st birthday with film makers.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Monster’: Salman Khan’s next with Vamshi Paidipally gets a title and first look; release date out",
+        "url": "https://www.thehindu.com/entertainment/movies/monster-first-look-salman-khan-vamshi-paidipally-nayanthara-vishal-mishra-dil-raju/article71861601.ece",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BAHAISH",
+      "clue": "Filmmaker who stated that 2026 was the year reality lost its credibility.",
+      "topic": "entertainment",
+      "source": {
+        "title": "2026 is the year reality lost its credibility, says filmmaker Bahaish Kapoor",
+        "url": "https://www.thehindu.com/entertainment/art/bahaish-kapoor-2026-reality-lost-credibility-absurdism-memes/article71844827.ece",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "SIRAJ",
+      "clue": "Indian bowler breathing fire and conceding a no-look flick for four.",
+      "topic": "sports",
+      "source": {
+        "title": "The takeaway of a dead-rubber game: Captain Shreyas Iyer rediscovers touch",
+        "url": "https://indianexpress.com/article/sports/cricket/india-sri-lanka-third-t20i-pune-shreyas-iyer-clean-sweep-11023219/",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "3D",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "1D",
+          "guess": "MALINGA"
+        },
+        {
+          "word": "5A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "6A",
+          "guess": "BAHAISH"
+        },
+        {
+          "word": "2D",
+          "guess": "BASTAR"
+        },
+        {
+          "word": "4D",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "1A",
+          "guess": "MEERUT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "4D",
+          "guess": "RONIT"
+        },
+        {
+          "word": "6A",
+          "guess": "KAPOOR"
+        },
+        {
+          "word": "2D",
+          "guess": "BASTAR"
+        },
+        {
+          "word": "1A",
+          "guess": "MEERUT"
+        },
+        {
+          "word": "3D",
+          "guess": "GAUTAM"
+        },
+        {
+          "word": "7A",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "1D",
+          "guess": "MAHARAJ"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "1A",
+          "guess": "MEERUT"
+        },
+        {
+          "word": "2D",
+          "guess": "BASTAR"
+        },
+        {
+          "word": "6A",
+          "guess": "BAHAISH"
+        },
+        {
+          "word": "4D",
+          "guess": "YASH"
+        },
+        {
+          "word": "3D",
+          "guess": "GAMBHIR"
+        },
+        {
+          "word": "7A",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "1D",
+          "guess": "DHONI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

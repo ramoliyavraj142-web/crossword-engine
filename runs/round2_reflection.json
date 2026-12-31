@@ -1,0 +1,14 @@
+{
+  "diagnosis": "Sports fan solved 6, entertainment fan solved 8 (overachieving due to full article reading), current affairs fan solved 4 (fell short of target 5-6). Current affairs fan gave up due to consecutive misses in sports/entertainment since they only read headlines for those topics.",
+  "change": "Difficulty 2 -> 2 (average 6.0/8). Adjust topic mix to give current affairs more full-article weight and make headline clues for non-target topics slightly more transparent so readers don't hit consecutive miss limits.",
+  "strategy": {
+    "difficulty": 2,
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "clue_guidance": "Clear, fun clues of at most 14 words with highly transparent context for headline-only readers.",
+    "answer_guidance": "Well-known names and central terms that prevent spelling traps and obscure synonyms."
+  }
+}

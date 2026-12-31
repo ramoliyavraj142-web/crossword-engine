@@ -1,0 +1,13 @@
+{
+  "diagnosis": "Sports fan scored 7 (above target 5-6), entertainment fan scored 4 (below target 5-6), and current affairs fan scored 5 (on target). Entertainment fan struggled with cross-topic sports items due to headline-only reading.",
+  "change": "Adjust topic mix slightly to balance the puzzle accessibility while keeping clues under 14 words and maintaining overall engagement.",
+  "strategy": {
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 4,
+      "current_affairs": 2
+    },
+    "clue_guidance": "Clear, fun clues of at most 14 words. Medium difficulty.",
+    "answer_guidance": "Names and terms that are central to the story."
+  }
+}

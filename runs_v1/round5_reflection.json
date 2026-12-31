@@ -1,0 +1,13 @@
+{
+  "diagnosis": "Scores are close to the target of 5-6 solved per persona, with sports_fan at 7, entertainment_fan at 6, and current_affairs_fan at 6. The current difficulty and topic mix are working well, but a tiny adjustment can help bring the sports fan down closer to the target range.",
+  "change": "Maintain the current topic mix and slightly increase clue subtlety to bring down high scores while keeping clues under 14 words.",
+  "strategy": {
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 2
+    },
+    "clue_guidance": "Slightly more nuanced, fun clues of at most 14 words to fine-tune difficulty.",
+    "answer_guidance": "Names and terms that are central to the story."
+  }
+}

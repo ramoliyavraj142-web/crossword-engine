@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-29",
+  "grid": [
+    "##A#CUBA#",
+    "##L#H##N#",
+    "VEENA##A#",
+    "##X#RITHU",
+    "##A#G##I#",
+    "#G##E##T#",
+    "VIDARBHA#",
+    "#L##S####",
+    "#L#######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "ALEXA",
+      "clue": "Voice assistant asked for the time by a retired medical representative.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Close Enough’: A father’s portrayal through a daughter’s lens",
+        "url": "https://www.thehindu.com/entertainment/movies/close-enough-documentary-a-fathers-portrayal-daughters-lens-blindness-archana-vasudev/article71867827.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "CUBA",
+      "clue": "Target of a U.S. attack that may have indirect economic impacts on India.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "U.S. attack on Cuba may have indirect impact on India, say analysts",
+        "url": "https://www.thehindu.com/business/us-attack-on-cuba-may-have-indirect-impact-on-india-say-analysts/article71869876.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CHARGERS",
+      "clue": "Infrastructure for electric vehicles sanctioned by the heavy industries ministry.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PM e-Drive scheme: Heavy Industries Ministry sanctions ₹1,177 crore for installation of 11,864 EV chargers",
+        "url": "https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "ANAHITA",
+      "clue": "Siter duo holding the audience's attention with pleasing voices.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Anahita and Apoorva are finding their place in the Carnatic music firmament",
+        "url": "https://www.thehindu.com/entertainment/music/anahita-apoorva-sisters-seamless-musical-dialogue/article71840203.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "VEENA",
+      "clue": "Instrument played by Jayanthi Kumaresh that greeted an old friend.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The veena that greets you like an old friend",
+        "url": "https://www.thehindu.com/entertainment/music/the-veena-that-greets-you-like-an-old-friend/article71862825.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "RITHU",
+      "clue": "Musical production exploring the relationship between seasons and ragas.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bengaluru’s Rithu is where seasons find their voice in ragas",
+        "url": "https://www.thehindu.com/entertainment/music/bengalurus-rithu-is-where-seasons-find-their-voice-in-ragas/article71865625.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 2,
+      "answer": "GILL",
+      "clue": "Steve Waugh backs this Indian player as an influential leader.",
+      "topic": "sports",
+      "source": {
+        "title": "Waugh backs Gill, Cummins to play influential roles in Border-Gavaskar Trophy",
+        "url": "https://www.thehindu.com/sport/cricket/waugh-backs-gill-cummins-to-play-influential-roles-in-border-gavaskar-trophy/article71870096.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "VIDARBHA",
+      "clue": "Defending champion that eliminated Tamil Nadu to reach the quarterfinals.",
+      "topic": "sports",
+      "source": {
+        "title": "Hazare Trophy: Vidarbha eliminates TN; Andhra, too, advances",
+        "url": "https://www.thehindu.com/sport/cricket/hazare-trophy-vidarbha-eliminates-tn-andhra-too-advances/article71869531.ece",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "GILL"
+        },
+        {
+          "word": "7A",
+          "guess": "VIDARBHA"
+        },
+        {
+          "word": "4A",
+          "guess": "VEENA"
+        },
+        {
+          "word": "2A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "2D",
+          "guess": "CHARGERS"
+        },
+        {
+          "word": "5A",
+          "guess": "RITHU"
+        },
+        {
+          "word": "3D",
+          "guess": "ANAHITA"
+        },
+        {
+          "word": "1D",
+          "guess": "ALEXA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "VEENA"
+        },
+        {
+          "word": "1D",
+          "guess": "ALEXA"
+        },
+        {
+          "word": "2A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "6D",
+          "guess": "GILL"
+        },
+        {
+          "word": "7A",
+          "guess": "VIDARBHA"
+        },
+        {
+          "word": "5A",
+          "guess": "RITHU"
+        },
+        {
+          "word": "2D",
+          "guess": "CHARGERS"
+        },
+        {
+          "word": "3D",
+          "guess": "ANAHITA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "6D",
+          "guess": "GILL"
+        },
+        {
+          "word": "2D",
+          "guess": "CHARGERS"
+        },
+        {
+          "word": "7A",
+          "guess": "VIDARBHA"
+        },
+        {
+          "word": "4A",
+          "guess": "VEENA"
+        },
+        {
+          "word": "1D",
+          "guess": "ALEXA"
+        },
+        {
+          "word": "5A",
+          "guess": "RITHU"
+        },
+        {
+          "word": "3D",
+          "guess": "ANAHITA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

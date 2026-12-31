@@ -1,0 +1,14 @@
+{
+  "diagnosis": "Sports fan scored 8/8 (above target max 6), entertainment fan scored 5/8 (within target), and current affairs fan scored 5/8 (within target). The sports fan over-performed because too many sports questions were included relative to the target balance, and sports fan reads full articles on sports. To bring all personas tightly into the 5-6 range, we should slightly rebalance the topic mix to reduce sports dominance.",
+  "change": "Difficulty 2 -> 2 (average 6.0/8). Difficulty 2 -> 2 (average 6.0/8). Adjust topic mix to 2 sports, 3 entertainment, and 3 current affairs to prevent the sports fan from over-indexing while maintaining stable scores for others.",
+  "strategy": {
+    "difficulty": 2,
+    "topic_mix": {
+      "sports": 2,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "clue_guidance": "Clear, fun clues of at most 14 words with highly transparent context for headline-only readers.",
+    "answer_guidance": "Well-known names and central terms that prevent spelling traps and obscure synonyms."
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "first",
+  "news_date": "2026-12-31",
+  "grid": [
+    "####KSDMA",
+    "#C#P#I###",
+    "#O#O#KNZM",
+    "#L#N#A##E",
+    "#L#G#N##D",
+    "#ANAND##U",
+    "#P#L#A##S",
+    "#S###R##A",
+    "TEZU#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "KSDMA",
+      "clue": "Kerala authority issuing a heat alert and temperature advisory.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Heat alert: Keralam disaster management authority cautions public as temperatures set to rise",
+        "url": "https://www.thehindu.com/news/national/kerala/heat-alert-keralam-disaster-management-authority-cautions-public-as-temperatures-set-to-rise/article71875807.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SIKANDAR",
+      "clue": "Captain leading Zimbabwe out at Eden Gardens in Kolkata.",
+      "topic": "sports",
+      "source": {
+        "title": "India vs. Zimbabwe ODIs: Final hurrah at home for RoKo?",
+        "url": "https://www.thehindu.com/sport/cricket/final-hurrah-at-home-for-roko/article71874109.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "COLLAPSE",
+      "clue": "Batting failure suffered by India ending at 134 for 7.",
+      "topic": "sports",
+      "source": {
+        "title": "Ind vs SA T20I: Will regret not converting the start, says Smriti Mandhana",
+        "url": "https://www.thehindu.com/sport/cricket/ind-vs-sa-t20i-will-regret-not-converting-the-start-says-smriti-mandhana/article71874168.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "PONGAL",
+      "clue": "Holiday festival seeing up to 30,000 visitors at the zoo.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tiger cubs, Chimpanzees and more: Vandalur Zoo beckons",
+        "url": "https://www.thehindu.com/entertainment/tiger-cubs-chimpanzees-and-more-vandalur-zoo-beckons/article71858674.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "KNZM",
+      "clue": "Knight Companion of the New Zealand Order of Merit honour.",
+      "topic": "sports",
+      "source": {
+        "title": "Kane Williamson thought knighthood mail was a spam message",
+        "url": "https://indianexpress.com/article/sports/cricket/kane-williamson-knighthood-new-zealand-order-of-merit-11027987/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "MEDUSA",
+      "clue": "Italian artist Linda Del Rosso exhibits this womb at an art show.",
+      "topic": "entertainment",
+      "source": {
+        "title": "A multi-media art exhibition in Thiruvananthapuram, where structures are shelters and cages",
+        "url": "https://www.thehindu.com/entertainment/art/a-art-exhibition-in-thiruvananthapuram-egg-nest-house-country-universe/article71872145.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "ANAND",
+      "clue": "Tamil Nadu Minister for Rural Development warning job applicants.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "T.N. Minister Anand cautions applicants against fraudsters promising Panchayat Secretary posts for bribe",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-minister-anand-cautions-applicants-against-fraudsters-promising-panchayat-secretary-posts-for-bribe/article71875268.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "TEZU",
+      "clue": "Headquarters town in Arunachal Pradesh's Lohit district warned about tigers.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Beware of roaming tiger, Arunachal town warned",
+        "url": "https://www.thehindu.com/news/national/arunachal-pradesh/beware-of-roaming-tiger-arunachal-town-warned/article71865064.ece",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "KNZM"
+        },
+        {
+          "word": "2D",
+          "guess": "SIKANDAR"
+        },
+        {
+          "word": "3D",
+          "guess": "COLLAPSE"
+        },
+        {
+          "word": "1A",
+          "guess": "KSDMA"
+        },
+        {
+          "word": "7A",
+          "guess": "ANAND"
+        },
+        {
+          "word": "8A",
+          "guess": "TEZU"
+        },
+        {
+          "word": "6D",
+          "guess": "MUDITA"
+        },
+        {
+          "word": "4D",
+          "guess": "KINDLE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "PONGAL"
+        },
+        {
+          "word": "5A",
+          "guess": "KNZM"
+        },
+        {
+          "word": "1A",
+          "guess": "KSDMA"
+        },
+        {
+          "word": "7A",
+          "guess": "ANAND"
+        },
+        {
+          "word": "6D",
+          "guess": "MEDUSA"
+        },
+        {
+          "word": "8A",
+          "guess": "TEZU"
+        },
+        {
+          "word": "3D",
+          "guess": "COLLAPSE"
+        },
+        {
+          "word": "2D",
+          "guess": "SIKANDAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KSDMA"
+        },
+        {
+          "word": "5A",
+          "guess": "KNZM"
+        },
+        {
+          "word": "7A",
+          "guess": "ANAND"
+        },
+        {
+          "word": "8A",
+          "guess": "TEZU"
+        },
+        {
+          "word": "3D",
+          "guess": "COLLAPSE"
+        },
+        {
+          "word": "2D",
+          "guess": "SIKANDAR"
+        },
+        {
+          "word": "4D",
+          "guess": "VANDAL"
+        },
+        {
+          "word": "6D",
+          "guess": "MANDAL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

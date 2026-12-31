@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#GAURAV##",
+    "S####X##K",
+    "H####A##O",
+    "R#AGARKAR",
+    "E#K#R###B",
+    "Y#H#B###A",
+    "A#I#A####",
+    "SALMAN###",
+    "####Z####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "GAURAV",
+      "clue": "Actor writes to PM Modi urging national-level protection law for artists.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rajasthan folk artist killed for refusing to keep performing, now a letter to PM Modi",
+        "url": "https://indianexpress.com/article/india/rajasthan-artist-protection-law-gaurav-dewasi-jasu-khan-murder-11021892/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "AXAR",
+      "clue": "Spinner holds his spot while India searches for his T20I partner.",
+      "topic": "sports",
+      "source": {
+        "title": "Varun, Kuldeep, Washington or Dhir: who is Axar Patel’s T20I spin partner?",
+        "url": "https://indianexpress.com/article/sports/cricket/axar-patel-t20i-spin-partner-india-varun-kuldeep-washington-dhir-11022027/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "SHREYAS",
+      "clue": "Captain's lack of runs causes concern despite team winning matches.",
+      "topic": "sports",
+      "source": {
+        "title": "Shreyas Iyer’s form not a concern as long India are winning, says Tilak Varma",
+        "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-form-tilak-varma-backing-india-sri-lanka-t20i-pune-11021962/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "KORBA",
+      "clue": "District where twenty-three juveniles escaped from an observation home.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "23 juveniles escape Korba observation home, Shawshank Redemption style",
+        "url": "https://indianexpress.com/article/india/korba-observation-home-23-juveniles-escape-washroom-hole-probe-11021633/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "AGARKAR",
+      "clue": "Former selector urges team to test bench strength in final T20I.",
+      "topic": "sports",
+      "source": {
+        "title": "‘Siraj has been in and out for a long time’: Agarkar urges India to test bench strength in 3rd T20I",
+        "url": "https://indianexpress.com/article/sports/cricket/mohammed-siraj-india-sri-lanka-3rd-t20i-squad-ajit-agarkar-gautam-gambhir-shreyas-iyer-11021618/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "AKHIL",
+      "clue": "Actor faces online backlash over comments about a blockbuster Malayalam film.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Akhil Akkineni faces backlash over saying he’d turn down Rs 332 cr hit Bethlehem Kudumba Unit",
+        "url": "https://indianexpress.com/article/entertainment/telugu/akhil-akkineni-faces-backlash-says-hed-turn-down-bethlehem-kudumba-unit-11021820/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "ARBAAZ",
+      "clue": "Actor reveals he turned down a famous role in Khiladi.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Arbaaz Khan says he turned down Akshay Kumar’s role in Khiladi, signed Daraar ‘on the road’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/arbaaz-khan-turned-down-akshay-kumar-role-in-khiladi-signed-daraar-on-the-road-11021764/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "SALMAN",
+      "clue": "Superstar's upcoming film teases a dark and rage-driven world.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan is ready to unleash his rage in SVC63; title glimpse to be revealed on his birthday",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khan-svc63-title-glimpse-to-be-revealed-on-birthday-11021813/",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "AXAR"
+        },
+        {
+          "word": "3D",
+          "guess": "SHREYAS"
+        },
+        {
+          "word": "5A",
+          "guess": "AGARKAR"
+        },
+        {
+          "word": "6D",
+          "guess": "ARBAAZ"
+        },
+        {
+          "word": "7A",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "4D",
+          "guess": "KORBA"
+        },
+        {
+          "word": "1A",
+          "guess": "AKHIL"
+        },
+        {
+          "word": "5D",
+          "guess": "AKHIL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "AXAR"
+        },
+        {
+          "word": "7A",
+          "guess": "SVC"
+        },
+        {
+          "word": "6D",
+          "guess": "ARBAAZ"
+        },
+        {
+          "word": "4D",
+          "guess": "KORBA"
+        },
+        {
+          "word": "5A",
+          "guess": "AGARKAR"
+        },
+        {
+          "word": "5D",
+          "guess": "AKHIL"
+        },
+        {
+          "word": "3D",
+          "guess": "SHREYAS"
+        },
+        {
+          "word": "1A",
+          "guess": "RAJASTHAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "KORBA"
+        },
+        {
+          "word": "2D",
+          "guess": "AXAR"
+        },
+        {
+          "word": "6D",
+          "guess": "ARBAAZ"
+        },
+        {
+          "word": "3D",
+          "guess": "SHREYAS"
+        },
+        {
+          "word": "5A",
+          "guess": "AGARKAR"
+        },
+        {
+          "word": "1A",
+          "guess": "GAURAV"
+        },
+        {
+          "word": "5D",
+          "guess": "AKHIL"
+        },
+        {
+          "word": "7A",
+          "guess": "SVC"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

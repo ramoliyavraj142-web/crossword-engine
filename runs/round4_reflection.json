@@ -1,0 +1,14 @@
+{
+  "diagnosis": "Sports fan gave up due to 3 consecutive misses in the second half, ending on 4/8. Current affairs fan also struggled with 3/8. Entertainment fan did well at 5/8. The mix of 2 sports, 3 entertainment, and 3 current affairs caused the sports fan to hit the consecutive miss threshold because non-sports headline clues were too ambiguous for them.",
+  "change": "Difficulty 2 -> 1 (average 4.0/8). Difficulty 2 -> 2 (average 4.0/8). Adjust topic mix back to 3 sports, 2 entertainment, and 3 current affairs, and make headline-only clues for cross-topics significantly more transparent to prevent consecutive misses while keeping answers accessible.",
+  "strategy": {
+    "difficulty": 1,
+    "topic_mix": {
+      "sports": 3,
+      "entertainment": 2,
+      "current_affairs": 3
+    },
+    "clue_guidance": "Clear, fun clues of at most 14 words with highly transparent, unambiguous context for headline-only readers to prevent consecutive misses.",
+    "answer_guidance": "Well-known names and central terms that prevent spelling traps and obscure synonyms."
+  }
+}
